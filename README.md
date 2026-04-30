@@ -44,3 +44,10 @@ list.each(entries, fn(entry) {
   }
 })
 ```
+
+## Contributing
+
+This package was written to solve a specific problem I had, and as such features
+and fixes outside of my immediate needs are unlikely to be implemented by me.
+**Pull requests are very welcome** but please do not open feature requests or
+bug reports unless you are prepared to implement them yourself 💕.
